@@ -1,7 +1,5 @@
 ---
 from: markdown+emoji
-execute: 
-  cache: true
 format: 
   letterbox-revealjs:
     js: revealjs-autoplay.js

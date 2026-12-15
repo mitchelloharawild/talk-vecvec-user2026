@@ -3,6 +3,9 @@ project:
   resources:
     - backgrounds/vector-particles.html
 
+execute:
+  freeze: auto
+
 format:
   revealjs:
     # main slide deck entry
