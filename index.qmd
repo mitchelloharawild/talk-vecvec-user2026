@@ -1,5 +1,15 @@
 ---
 from: markdown+emoji
+pagetitle: "Semantic vectors for safer statistics"
+author: Mitchell O'Hara-Wild
+date: 2026-07-09
+image: preview.png
+citation:
+  type: speech
+  event-title: "useR! 2026"
+  event-place: Warsaw, Poland
+slides-hub:
+  slug: user2026
 format: 
   letterbox-revealjs:
     js: revealjs-autoplay.js
