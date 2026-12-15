@@ -1,5 +1,6 @@
 project:
   type: website
+  post-render: _extensions/mitchelloharawild/slides-hub/bundle.ts
   resources:
     - backgrounds/vector-particles.html
 
