@@ -1,5 +1,7 @@
 project:
   type: website
+  render:
+    - index.qmd
   post-render: _extensions/mitchelloharawild/slides-hub/bundle.ts
 
 filters:
