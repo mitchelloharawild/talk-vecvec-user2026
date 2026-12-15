@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "kind": "bundle",
+  "generator": "slides-hub 0.1.0",
+  "quarto": "1.10.18",
+  "rendered": "2026-12-16T10:01:21+11:00",
+  "commit": "bb37e94850eebc3cd08cd728815ff8df74a6a30c",
+  "documents": {
+    "index.qmd": {
+      "output": "index.html",
+      "formats": [
+        "letterbox-revealjs"
+      ]
+    }
+  },
+  "main": "index.qmd",
+  "metadata": {
+    "pagetitle": "Semantic vectors for safer statistics",
+    "author": "Mitchell O'Hara-Wild",
+    "date": "2026-07-09",
+    "image": "preview.png",
+    "citation": {
+      "type": "speech",
+      "event-title": "useR! 2026",
+      "event-place": "Warsaw, Poland"
+    },
+    "slides-hub": {
+      "slug": "user2026"
+    }
+  }
+}

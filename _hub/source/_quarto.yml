@@ -1,0 +1,25 @@
+project:
+  type: website
+  pre-render: _extensions/mitchelloharawild/unsplash-credits/unsplash-fetch.ts
+  render:
+    - index.qmd
+  post-render: _extensions/mitchelloharawild/slides-hub/bundle.ts
+
+filters:
+  - slides-hub
+  - unsplash-credits
+
+execute:
+  freeze: auto
+
+format:
+  revealjs:
+    # main slide deck entry
+    self-contained: false
+    theme: default
+
+# default document
+metadata:
+  # index.qmd will be the main slide deck
+  execute:
+    echo: false

@@ -313,12 +313,5 @@
     "title": "",
     "section": "",
     "text": "Visualising distributions\n\nlibrary(ggdist)\nlibrary(ggplot2)\ndf &lt;- tibble::tibble(\n  name = c(\"Gamma(2,1)\", \"Normal(5,1)\", \"Mixture\"),\n  dist = c(dist_gamma(2,1), dist_normal(5,1),\n           dist_mixture(dist_gamma(2,1), dist_normal(5, 1), weights = c(0.4, 0.6)))\n)\nggplot(df, aes(y = factor(name, levels = rev(name)))) +\n  stat_dist_halfeye(aes(dist = dist)) + \n  labs(title = \"Density function for a mixture of distributions\", y = NULL, x = NULL)"
-  },
-  {
-    "objectID": "todo.html#todo",
-    "href": "todo.html#todo",
-    "title": "",
-    "section": "TODO",
-    "text": "TODO\n\nAdd more explanation of the inner data structure of a vecvec\nExpand explanation of vecvec (e.g. arrays)\nReduce emphasis on {distributional}, possibly expand {mixtime}\nAdd open question on subvec - does this ‘expansion’ idea apply to MVN?"
   }
 ]
