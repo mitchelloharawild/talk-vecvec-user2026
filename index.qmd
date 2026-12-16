@@ -8,7 +8,8 @@ citation:
   type: speech
   event-title: "useR! 2026"
   event-place: Warsaw, Poland
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: user2026
 format: 
   letterbox-revealjs:
